@@ -64,9 +64,11 @@ int main() {
         std::cout << "Декабрь\n";
         break;
     default:
+        std::cout << "Неправильный номер!\n";
         break;
     }
 } while (month != 0);
     
+    std::cout << "До свидания\n";
     return 0;
 }
